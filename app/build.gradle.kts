@@ -1,14 +1,16 @@
-
 plugins {
-    id("com.android.application")
+    alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.ksp)
 }
 
 android {
     namespace = "com.spellquest.app"
-    compileSdk = 36
-
+compileSdk {
+    version = release(37) {
+        minorApiLevel = 2
+    }
+}
     defaultConfig {
         applicationId = "com.spellquest.app"
         minSdk = 26
@@ -34,12 +36,15 @@ ksp {
 
 dependencies {
     implementation(platform(libs.compose.bom))
+
     implementation(libs.activity)
     implementation(libs.lifecycle.compose)
     implementation(libs.viewmodel)
+
     implementation(libs.room)
     implementation(libs.room.ktx)
     ksp(libs.room.compiler)
+
     implementation(libs.datastore)
     implementation(libs.ink)
     implementation(libs.tasks)
