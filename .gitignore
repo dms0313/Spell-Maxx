@@ -1,0 +1,14 @@
+.gradle/
+.kotlin/
+.tools/
+build/
+**/build/
+local.properties
+.idea/
+!.idea/
+.idea/*
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
+*.iml
+captures/
+__pycache__/

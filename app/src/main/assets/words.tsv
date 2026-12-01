@@ -1,0 +1,401 @@
+id	spelling	grade	difficulty	category	definition	sentence	tags
+1	am	0	1	Sight words	A word that tells something about me now.	I am ready to paint.	sight-words
+2	an	0	1	Sight words	A word used before one thing whose name starts with a vowel sound.	She ate an apple.	sight-words
+3	as	0	1	Sight words	A word used to compare things.	Your hat is as red as mine.	sight-words
+4	at	0	1	Sight words	A word that points to a place or time.	Meet me at the gate.	sight-words
+5	be	0	1	Sight words	To exist or become something.	One day I may be a cook.	sight-words
+6	by	0	1	Sight words	Next to something.	Sit by my chair.	sight-words
+7	do	0	1	Sight words	To carry out an action.	Can you do a little dance?	sight-words
+8	go	0	1	Sight words	To move from here to another place.	Let us go to the park.	sight-words
+9	he	0	1	Sight words	A word for a boy or man already mentioned.	That is Ben, and he loves art.	sight-words
+10	if	0	1	Sight words	A word that introduces something that might happen.	Bring a coat if it rains.	sight-words
+11	in	0	1	Sight words	Inside something.	The key is in my bag.	sight-words
+12	is	0	1	Sight words	A word that tells what one thing does or what it is like now.	The milk is cold.	sight-words
+13	it	0	1	Sight words	A word used in place of the name of a thing.	I found a shell and put it in my pocket.	sight-words
+14	me	0	1	Sight words	A word for myself when something happens to me.	Pass the ball to me.	sight-words
+15	my	0	1	Sight words	Belonging to me.	Here is my red cup.	sight-words
+16	no	0	1	Sight words	An answer that means you do not agree or do not want something.	I said no to more soup.	sight-words
+17	of	0	1	Sight words	A word that links a part or amount to a whole.	I ate part of the plum.	sight-words
+18	on	0	1	Sight words	Touching the top or surface of something.	Put the lid on the jar.	sight-words
+19	or	0	1	Sight words	A word that offers another choice.	Would you like milk or water?	sight-words
+20	so	0	1	Sight words	A word that shows a result.	The path was wet, so we went slowly.	sight-words
+21	to	0	1	Sight words	Toward a place or person.	Walk to the door.	sight-words
+22	up	0	1	Sight words	Toward a higher place.	Look up at the kite.	sight-words
+23	us	0	1	Sight words	Me and at least one other person.	Grandma read us a story.	sight-words
+24	we	0	1	Sight words	The person speaking together with others.	After lunch we fed the fish.	sight-words
+25	the	0	1	Sight words	A word that points to a particular thing.	Please close the blue gate.	sight-words
+26	and	0	1	Sight words	A word that joins things together.	We saw a cat and a dog.	sight-words
+27	for	0	1	Sight words	A word that tells who will receive something.	This card is for you.	sight-words
+28	has	0	1	Sight words	Owns or holds something.	The rabbit has long ears.	sight-words
+29	her	0	1	Sight words	Belonging to a girl or woman.	Mia tied her shoe.	sight-words
+30	his	0	1	Sight words	Belonging to a boy or man.	Leo hung up his coat.	sight-words
+31	not	0	1	Sight words	A word that makes something untrue.	The cup is not empty.	sight-words
+32	you	0	1	Sight words	The person or people being spoken to.	Will you draw with me?	sight-words
+33	was	0	1	Sight words	A word that tells how someone or something used to be.	Our puppy was tiny last year.	sight-words
+34	are	0	1	Sight words	A word that tells how several things look or feel now.	The berries are sweet.	sight-words
+35	can	0	1	Sight words	To be able to do something.	I can hop on one foot.	sight-words
+36	did	0	1	Sight words	Carried out an action in the past.	I did my puzzle before lunch.	sight-words
+37	had	0	1	Sight words	Owned or held something in the past.	We had a picnic yesterday.	sight-words
+38	get	0	1	Sight words	To receive or pick up something.	Please get a spoon.	sight-words
+39	got	0	1	Sight words	Received or picked up something.	I got a card today.	sight-words
+40	yes	0	1	Sight words	An answer that shows agreement.	She said yes to a turn on the swing.	sight-words
+41	cat	0	2	Short A	A pet with whiskers and soft paws.	Our cat naps on my lap.	short-a,closed-syllable
+42	bat	0	2	Short A	A flying animal that often rests upside down.	The bat flew out at dusk.	short-a,closed-syllable
+43	hat	0	2	Short A	Something you wear on your head.	My hat has a yellow brim.	short-a,closed-syllable
+44	mat	0	2	Short A	A flat pad that covers part of a floor.	Wipe your feet on the mat.	short-a,closed-syllable
+45	pat	0	2	Short A	To touch gently with a flat hand.	I pat the dog on its back.	short-a,closed-syllable
+46	sat	0	2	Short A	Rested with the body supported by a seat.	Dad sat beside my bed.	short-a,closed-syllable
+47	rat	0	2	Short A	A small animal like a mouse with a long tail.	The pet rat held a pea.	short-a,closed-syllable
+48	fat	0	2	Short A	The part of food such as oil that stores energy.	There is fat in butter.	short-a,closed-syllable
+49	bag	0	2	Short A	A soft container for carrying things.	My bag holds two books.	short-a,closed-syllable
+50	rag	0	2	Short A	A piece of cloth used for wiping.	Use a rag to wipe the table.	short-a,closed-syllable
+51	tag	0	2	Short A	A little label attached to something.	The tag on my bag has my name.	short-a,closed-syllable
+52	wag	0	2	Short A	To move back and forth.	I saw the puppy wag its tail.	short-a,closed-syllable
+53	van	0	2	Short A	A roomy vehicle that carries people or things.	Our van took us to the farm.	short-a,closed-syllable
+54	pan	0	2	Short A	A metal dish used for cooking.	Dad cracked an egg into the pan.	short-a,closed-syllable
+55	man	0	2	Short A	A grown-up boy.	The man waved from the train.	short-a,closed-syllable
+56	fan	0	2	Short A	A tool that moves air to cool you.	The fan blew my hair.	short-a,closed-syllable
+57	ran	0	2	Short A	Moved quickly on foot in the past.	Sam ran to the fence.	short-a,closed-syllable
+58	jam	0	2	Short A	A sweet spread made from fruit.	I spread plum jam on toast.	short-a,closed-syllable
+59	ram	0	2	Short A	A grown male sheep.	The ram stood near the sheep.	short-a,closed-syllable
+60	ham	0	2	Short A	Meat from the back leg of a pig.	She put ham in her sandwich.	short-a,closed-syllable
+61	lap	0	2	Short A	The top of your legs when you sit.	The kitten curled up in my lap.	short-a,closed-syllable
+62	cap	0	2	Short A	A soft hat often made with a brim.	His cap kept the sun out.	short-a,closed-syllable
+63	map	0	2	Short A	A drawing that shows where places are.	The map shows our pond.	short-a,closed-syllable
+64	nap	0	2	Short A	A short sleep.	The baby took a nap after lunch.	short-a,closed-syllable
+65	tap	0	2	Short A	To touch lightly and quickly.	Please tap the drum once.	short-a,closed-syllable
+66	gap	0	2	Short A	An open space between things.	Sunlight came through a gap in the fence.	short-a,closed-syllable
+67	pad	0	2	Short A	A stack of paper joined along one edge.	I drew a boat on my pad.	short-a,closed-syllable
+68	sad	0	2	Short A	Feeling unhappy.	I felt sad when the game ended.	short-a,closed-syllable
+69	mad	0	2	Short A	Feeling angry.	I was mad when my tower fell.	short-a,closed-syllable
+70	dad	0	2	Short A	A father.	My dad reads silly stories.	short-a,closed-syllable
+71	bad	0	2	Short A	Harmful or unpleasant.	The old milk had a bad smell.	short-a,closed-syllable
+72	lad	0	2	Short A	A boy.	The lad in the tale found a key.	short-a,closed-syllable
+73	cab	0	2	Short A	A car that takes riders places for a fee.	Our cab stopped at the station.	short-a,closed-syllable
+74	dab	0	2	Short A	A small amount touched onto something.	Add a dab of blue paint.	short-a,closed-syllable
+75	lab	0	2	Short A	A place where people study and test things.	We saw a rock in the science lab.	short-a,closed-syllable
+76	wax	0	2	Short A	A soft material used to make candles.	The candle was made of yellow wax.	short-a,closed-syllable
+77	yam	0	2	Short A	A root vegetable that grows underground.	We baked a yam for dinner.	short-a,closed-syllable
+78	yak	0	2	Short A	A shaggy animal with horns that lives in high places.	The yak had a thick coat.	short-a,closed-syllable
+79	pal	0	2	Short A	A friend.	My pal saved me a seat.	short-a,closed-syllable
+80	gas	0	2	Short A	A form of matter that spreads to fill a space.	Air is a mix of more than one gas.	short-a,closed-syllable
+81	big	0	3	Short vowels	Large in size.	We rolled a big snowball.	short-i,closed-syllable
+82	dig	0	3	Short vowels	To make a hole by moving dirt.	Let us dig a hole for the seed.	short-i,closed-syllable
+83	fig	0	3	Short vowels	A soft fruit with many tiny seeds.	I cut the ripe fig in half.	short-i,closed-syllable
+84	pig	0	3	Short vowels	A farm animal with a round snout.	The pig sniffed the straw.	short-i,closed-syllable
+85	wig	0	3	Short vowels	Hair made to fit over a person's own hair.	The clown wore a green wig.	short-i,closed-syllable
+86	fin	0	3	Short vowels	A part a fish uses to swim or steer.	I saw a fin above the water.	short-i,closed-syllable
+87	pin	0	3	Short vowels	A thin point used to hold things together.	The tailor used a pin on the cloth.	short-i,closed-syllable
+88	tin	0	3	Short vowels	A metal container with a lid.	My crayons fit in a little tin.	short-i,closed-syllable
+89	win	0	3	Short vowels	To finish a game ahead of others.	Both teams hope to win.	short-i,closed-syllable
+90	bin	0	3	Short vowels	A container for storing things.	Put the blocks in the blue bin.	short-i,closed-syllable
+91	lip	0	3	Short vowels	The soft edge of your mouth.	A crumb stuck to my top lip.	short-i,closed-syllable
+92	hip	0	3	Short vowels	The side of the body above the leg.	She rested one hand on her hip.	short-i,closed-syllable
+93	dip	0	3	Short vowels	To put something briefly into liquid.	I dip my brush in water.	short-i,closed-syllable
+94	sip	0	3	Short vowels	To drink a little at a time.	Please sip the warm milk.	short-i,closed-syllable
+95	tip	0	3	Short vowels	The narrow end of something.	The tip of my pencil broke.	short-i,closed-syllable
+96	zip	0	3	Short vowels	To close something with a zipper.	I can zip my coat.	short-i,closed-syllable
+97	rip	0	3	Short vowels	To tear apart.	Try not to rip the paper.	short-i,closed-syllable
+98	sit	0	3	Short vowels	To rest your body on a seat.	Come sit next to me.	short-i,closed-syllable
+99	hit	0	3	Short vowels	To strike something.	My bat hit the ball.	short-i,closed-syllable
+100	fit	0	3	Short vowels	To be the right size.	These mittens fit my hands.	short-i,closed-syllable
+101	kit	0	3	Short vowels	A set of things used together.	Our art kit has brushes.	short-i,closed-syllable
+102	pit	0	3	Short vowels	The hard seed inside a peach or cherry.	My peach had a big pit.	short-i,closed-syllable
+103	bit	0	3	Short vowels	A small piece or amount.	I saved a bit of ribbon.	short-i,closed-syllable
+104	lid	0	3	Short vowels	A cover for a container.	Lift the lid from the box.	short-i,closed-syllable
+105	kid	0	3	Short vowels	A child.	One kid brought a kite to the picnic.	short-i,closed-syllable
+106	hid	0	3	Short vowels	Put something where it could not be seen.	I hid a note under the cup.	short-i,closed-syllable
+107	mix	0	3	Short vowels	To stir things together.	Help me mix the two colors.	short-i,closed-syllable
+108	fix	0	3	Short vowels	To make something work again.	We can fix the broken wheel.	short-i,closed-syllable
+109	six	0	3	Short vowels	One more than five.	My egg box holds six eggs.	short-i,closed-syllable
+110	him	0	3	Short vowels	A word for a boy or man receiving an action.	Tom smiled when I waved to him.	short-i,closed-syllable
+111	rim	0	3	Short vowels	The outer edge of a round object.	A bird sat on the rim of the bowl.	short-i,closed-syllable
+112	dim	0	3	Short vowels	Giving only a little light.	A dim lamp lit our tent.	short-i,closed-syllable
+113	bib	0	3	Short vowels	A cloth worn under the chin at meals.	The baby's bib caught a pea.	short-i,closed-syllable
+114	rib	0	3	Short vowels	One of the curved bones around your chest.	A doctor showed us a rib on the model.	short-i,closed-syllable
+115	fib	0	3	Short vowels	A small made-up story told as if true.	The puppet told a fib about the pie.	short-i,closed-syllable
+116	lit	0	3	Short vowels	Gave light to a place.	The lantern lit the path.	short-i,closed-syllable
+117	mill	0	3	Short vowels	A place where grain is ground into flour.	The old mill has a big wheel.	short-i,closed-syllable
+118	mitt	0	3	Short vowels	A glove with a space for several fingers together.	My mitt kept my hand warm.	short-i,closed-syllable
+119	hill	0	3	Short vowels	Land that rises above the ground around it.	We rolled down the grassy hill.	short-i,closed-syllable
+120	will	0	3	Short vowels	A word that tells about something to come.	We will plant beans tomorrow.	short-i,closed-syllable
+121	bed	0	4	Short vowels	Furniture used for sleeping.	My blanket fell off the bed.	short-e,closed-syllable
+122	red	0	4	Short vowels	The color of a ripe tomato.	A red leaf landed on my sleeve.	short-e,closed-syllable
+123	fed	0	4	Short vowels	Gave food to someone or something.	I fed the rabbit a carrot.	short-e,closed-syllable
+124	led	0	4	Short vowels	Guided someone or something.	A path led us to the pond.	short-e,closed-syllable
+125	hen	0	4	Short vowels	A grown female chicken.	The hen sat on her eggs.	short-e,closed-syllable
+126	pen	0	4	Short vowels	A tool that makes marks with ink.	I wrote my name with a pen.	short-e,closed-syllable
+127	ten	0	4	Short vowels	One more than nine.	Count to ten with me.	short-e,closed-syllable
+128	men	0	4	Short vowels	More than one grown man.	Two men helped lift the bench.	short-e,closed-syllable
+129	den	0	4	Short vowels	A sheltered home for some wild animals.	The fox slept in its den.	short-e,closed-syllable
+130	net	0	4	Short vowels	A tool made of string with holes between strands.	A leaf stuck in our fishing net.	short-e,closed-syllable
+131	pet	0	4	Short vowels	An animal cared for by a person.	My pet loves to chew carrots.	short-e,closed-syllable
+132	vet	0	4	Short vowels	A doctor who cares for animals.	The vet checked our rabbit.	short-e,closed-syllable
+133	wet	0	4	Short vowels	Covered with water or another liquid.	My socks got wet in the puddle.	short-e,closed-syllable
+134	let	0	4	Short vowels	To allow.	Please let me try the slide.	short-e,closed-syllable
+135	set	0	4	Short vowels	To put in place.	I set my cup on the shelf.	short-e,closed-syllable
+136	met	0	4	Short vowels	Came together with someone.	I met my friend at the bus.	short-e,closed-syllable
+137	jet	0	4	Short vowels	An airplane with a powerful type of engine.	The jet left a white trail.	short-e,closed-syllable
+138	leg	0	4	Short vowels	A body part used for standing or walking.	I balanced on one leg.	short-e,closed-syllable
+139	peg	0	4	Short vowels	A small post used to hang or hold something.	Hang the bag on the peg.	short-e,closed-syllable
+140	beg	0	4	Short vowels	To ask for something very strongly.	Our dog likes to beg for treats.	short-e,closed-syllable
+141	web	0	4	Short vowels	A net of silk made by a spider.	Rain shone on the spider's web.	short-e,closed-syllable
+142	gem	0	4	Short vowels	A special stone used in jewelry.	A blue gem sparkled in the ring.	short-e,closed-syllable
+143	hem	0	4	Short vowels	A folded edge sewn on cloth.	The hem of my dress has tiny stars.	short-e,closed-syllable
+144	bell	0	4	Short vowels	A hollow object that rings when struck.	The small bell rang at lunch.	short-e,closed-syllable
+145	well	0	4	Short vowels	A deep hole made to reach water.	They drew water from the stone well.	short-e,closed-syllable
+146	tell	0	4	Short vowels	To give information using words.	Please tell us a story.	short-e,closed-syllable
+147	yell	0	4	Short vowels	To say something in a loud voice.	We yell with joy when our team scores.	short-e,closed-syllable
+148	sell	0	4	Short vowels	To give something in exchange for money.	They sell corn at the farm.	short-e,closed-syllable
+149	mess	0	4	Short vowels	Things scattered or out of order.	The spilled flour made a mess.	short-e,closed-syllable
+150	less	0	4	Short vowels	A smaller amount.	This little cup holds less juice.	short-e,closed-syllable
+151	dog	0	4	Short vowels	A furry pet that can bark.	Our dog fetched a stick.	short-o,closed-syllable
+152	log	0	4	Short vowels	A thick piece of a tree trunk.	A turtle rested on a log.	short-o,closed-syllable
+153	fog	0	4	Short vowels	A low cloud near the ground.	The fog hid the far trees.	short-o,closed-syllable
+154	jog	0	4	Short vowels	To run at a gentle pace.	I jog around the field.	short-o,closed-syllable
+155	hog	0	4	Short vowels	A large pig.	The hog rolled in the mud.	short-o,closed-syllable
+156	hot	0	4	Short vowels	Having a high temperature.	The soup is too hot to sip.	short-o,closed-syllable
+157	pot	0	4	Short vowels	A deep dish for cooking.	We made soup in a pot.	short-o,closed-syllable
+158	cot	0	4	Short vowels	A small simple bed.	I slept on a cot at camp.	short-o,closed-syllable
+159	dot	0	4	Short vowels	A little round mark.	Make a dot with your pen.	short-o,closed-syllable
+160	lot	0	4	Short vowels	A large amount.	We saw a lot of birds.	short-o,closed-syllable
+161	top	0	5	Short vowels	The highest part of something.	Put the star on top of the tree.	short-o,closed-syllable
+162	hop	0	5	Short vowels	To jump on one foot or in little leaps.	The rabbit can hop across the grass.	short-o,closed-syllable
+163	mop	0	5	Short vowels	A tool used to wash a floor.	The mop left shiny wet lines.	short-o,closed-syllable
+164	pop	0	5	Short vowels	To burst with a quick sound.	The bubbles pop on my nose.	short-o,closed-syllable
+165	cop	0	5	Short vowels	Another word for a police officer.	A cop helped us cross the street.	short-o,closed-syllable
+166	box	0	5	Short vowels	A container with flat sides.	I keep shells in a box.	short-o,closed-syllable
+167	fox	0	5	Short vowels	A wild animal with pointed ears and a bushy tail.	The fox trotted over the snow.	short-o,closed-syllable
+168	ox	0	5	Short vowels	A strong farm animal used to pull heavy loads.	The ox pulled a cart.	short-o,closed-syllable
+169	rod	0	5	Short vowels	A thin straight bar.	We hung curtains on a rod.	short-o,closed-syllable
+170	nod	0	5	Short vowels	To move your head down and up.	Give a nod if you are ready.	short-o,closed-syllable
+171	pod	0	5	Short vowels	A case that holds seeds.	I found peas in the green pod.	short-o,closed-syllable
+172	sob	0	5	Short vowels	To cry with shaky breaths.	The lost bear in the story began to sob.	short-o,closed-syllable
+173	job	0	5	Short vowels	Work done by a person.	My job is to water the plants.	short-o,closed-syllable
+174	cob	0	5	Short vowels	The middle of an ear of corn.	I ate corn from the cob.	short-o,closed-syllable
+175	mom	0	5	Short vowels	A mother.	My mom tucked me in.	short-o,closed-syllable
+176	bug	0	5	Short vowels	A small crawling or flying creature.	A green bug sat on my shoe.	short-u,closed-syllable
+177	hug	0	5	Short vowels	To wrap your arms around someone gently.	I hug my toy bear at night.	short-u,closed-syllable
+178	jug	0	5	Short vowels	A container with a handle for pouring.	Fill the jug with water.	short-u,closed-syllable
+179	mug	0	5	Short vowels	A cup with a handle.	My mug has a picture of a duck.	short-u,closed-syllable
+180	rug	0	5	Short vowels	A covering for part of a floor.	The rug feels soft under my toes.	short-u,closed-syllable
+181	tug	0	5	Short vowels	To pull with a quick strong movement.	Give the rope a gentle tug.	short-u,closed-syllable
+182	dug	0	5	Short vowels	Made a hole in the ground.	Our puppy dug a small hole.	short-u,closed-syllable
+183	sun	0	5	Short vowels	The star that gives Earth light and warmth.	The sun warmed my face.	short-u,closed-syllable
+184	run	0	5	Short vowels	To move quickly on your feet.	We run to the big tree.	short-u,closed-syllable
+185	fun	0	5	Short vowels	Something that gives you joy.	Making a fort was fun.	short-u,closed-syllable
+186	bun	0	5	Short vowels	A small round piece of bread.	I put jam on my bun.	short-u,closed-syllable
+187	cup	0	5	Short vowels	A small container for drinking.	My cup is full of milk.	short-u,closed-syllable
+188	pup	0	5	Short vowels	A young dog.	The pup tripped over the ball.	short-u,closed-syllable
+189	cut	0	5	Short vowels	To divide something with a sharp edge.	Dad cut the pear in half.	short-u,closed-syllable
+190	hut	0	5	Short vowels	A small simple shelter.	The hikers rested in a hut.	short-u,closed-syllable
+191	nut	0	5	Short vowels	A seed with a hard shell.	The squirrel hid a nut.	short-u,closed-syllable
+192	but	0	5	Short vowels	A word that shows two ideas are different.	The box is small but heavy.	short-u,closed-syllable
+193	mud	0	5	Short vowels	Soft wet dirt.	My boots sank into the mud.	short-u,closed-syllable
+194	bud	0	5	Short vowels	A small part of a plant that may open into a leaf or flower.	A pink bud grew on the twig.	short-u,closed-syllable
+195	cub	0	5	Short vowels	A young bear or other wild animal.	The bear cub climbed a stump.	short-u,closed-syllable
+196	rub	0	5	Short vowels	To move back and forth against a surface.	I rub my hands to warm them.	short-u,closed-syllable
+197	tub	0	5	Short vowels	A deep open container that can hold water.	The toy duck floats in the tub.	short-u,closed-syllable
+198	bus	0	5	Short vowels	A large vehicle that carries many people.	The bus stops near our school.	short-u,closed-syllable
+199	hum	0	5	Short vowels	To make a tune with your lips closed.	I like to hum while I draw.	short-u,closed-syllable
+200	gum	0	5	Short vowels	A chewy treat that stays in one piece.	A stick of gum was in the wrapper.	short-u,closed-syllable
+1001	flag	1	1	Beginning blends	A piece of cloth that stands for a group or place.	We raised the flag above our fort.	initial-blend
+1002	flat	1	1	Beginning blends	Smooth and level.	The stone had one flat side.	initial-blend
+1003	flap	1	1	Beginning blends	To move wings up and down.	The duck began to flap its wings.	initial-blend
+1004	flip	1	1	Beginning blends	To turn something over quickly.	I can flip the pancake.	initial-blend
+1005	flop	1	1	Beginning blends	To drop down loosely.	The puppy likes to flop on a cushion.	initial-blend
+1006	frog	1	1	Beginning blends	A jumping animal with smooth skin.	The frog jumped into the pond.	initial-blend
+1007	from	1	1	Beginning blends	A word that tells where something started.	This postcard came from my cousin.	initial-blend
+1008	free	1	1	Beginning blends	Able to move without being held.	We let the butterfly fly free.	initial-blend
+1009	fresh	1	1	Beginning blends	Picked or made a short time ago.	We ate fresh peas from the garden.	initial-blend
+1010	fret	1	1	Beginning blends	To feel worried.	I try not to fret when I make a mistake.	initial-blend
+1011	clap	1	1	Beginning blends	To strike your palms together.	We clap when the song ends.	initial-blend
+1012	clam	1	1	Beginning blends	A water animal inside two shells joined together.	A clam hid in the sand.	initial-blend
+1013	clip	1	1	Beginning blends	A small fastener that holds things together.	I used a clip to hold my papers.	initial-blend
+1014	club	1	1	Beginning blends	A group of people who share an interest.	Our chess club meets on Fridays.	initial-blend
+1015	clog	1	1	Beginning blends	To block a narrow passage.	Leaves can clog the drain.	initial-blend
+1016	crab	1	1	Beginning blends	A water animal with claws and a hard shell.	The crab walked sideways.	initial-blend
+1017	crib	1	1	Beginning blends	A small bed with tall sides for a baby.	My brother slept in his crib.	initial-blend
+1018	crop	1	1	Beginning blends	Plants that a farmer grows to harvest.	Corn is the biggest crop on our farm.	initial-blend
+1019	crust	1	1	Beginning blends	The firm outside of a loaf of bread.	My toast had a crunchy crust.	initial-blend
+1020	crisp	1	1	Beginning blends	Firm and crunchy.	The crisp apple snapped when I bit it.	initial-blend
+1021	brag	1	1	Beginning blends	To talk too proudly about yourself.	I won the race but chose not to brag.	initial-blend
+1022	brim	1	1	Beginning blends	The edge of a hat that sticks out.	Her hat has a wide brim.	initial-blend
+1023	brick	1	1	Beginning blends	A hard block used to build walls.	One red brick was loose.	initial-blend
+1024	brisk	1	1	Beginning blends	Quick and full of energy.	We took a brisk walk around the block.	initial-blend
+1025	brush	1	1	Beginning blends	A tool with bristles for painting or cleaning.	My paint brush has a blue handle.	initial-blend
+1026	blot	1	1	Beginning blends	A spot made by a drop of liquid.	A black blot of ink dried on the page.	initial-blend
+1027	blob	1	1	Beginning blends	A roundish lump with no clear shape.	My clay snail began as a blob.	initial-blend
+1028	block	1	1	Beginning blends	A solid piece used for building.	Put a square block on the tower.	initial-blend
+1029	black	1	1	Beginning blends	The color of coal.	A black feather lay on the grass.	initial-blend
+1030	blend	1	1	Beginning blends	To mix things until they come together.	We blend red and white paint.	initial-blend
+1031	drip	1	1	Beginning blends	To fall in small drops.	Water began to drip from my coat.	initial-blend
+1032	drop	1	1	Beginning blends	A small bead of liquid.	A drop of dew sat on the leaf.	initial-blend
+1033	drum	1	1	Beginning blends	A musical instrument played by tapping a stretched surface.	We tapped a beat on the drum.	initial-blend
+1034	drag	1	1	Beginning blends	To pull something along a surface.	We drag our sled up the hill.	initial-blend
+1035	dress	1	1	Beginning blends	A piece of clothing with a top and skirt joined together.	My green dress has a pocket.	initial-blend
+1036	grin	1	1	Beginning blends	A big smile.	A grin spread across her face.	initial-blend
+1037	grip	1	1	Beginning blends	To hold something firmly.	I grip the handle with both hands.	initial-blend
+1038	grub	1	1	Beginning blends	A soft young insect that often looks like a worm.	The robin pulled a grub from the lawn.	initial-blend
+1039	grab	1	1	Beginning blends	To take hold of something quickly.	Please grab a towel for me.	initial-blend
+1040	grass	1	1	Beginning blends	A plant with narrow green blades.	Our ball rolled into the tall grass.	initial-blend
+1041	hand	1	2	Ending blends	The part at the end of your arm with fingers.	Raise your hand if you have a question.	final-blend
+1042	sand	1	2	Ending blends	Tiny grains of rock found on many beaches.	The sand was warm under my toes.	final-blend
+1043	band	1	2	Ending blends	A group of people who play music together.	The band played under the tree.	final-blend
+1044	land	1	2	Ending blends	The solid ground outside a body of water.	The sailor waved when she saw land.	final-blend
+1045	bend	1	2	Ending blends	To make something curve.	We bend the wire into a circle.	final-blend
+1046	send	1	2	Ending blends	To cause something to go to another place.	I will send my cousin a card.	final-blend
+1047	lend	1	2	Ending blends	To let someone use something for a while.	Can you lend me a pencil?	final-blend
+1048	pond	1	2	Ending blends	A small body of still water.	The pond had frogs along its edge.	final-blend
+1049	wind	1	2	Ending blends	Moving air.	The wind carried my kite high.	final-blend
+1050	kind	1	2	Ending blends	Gentle and caring toward others.	It was kind of you to share.	final-blend
+1051	jump	1	2	Ending blends	To push off the ground with your feet.	I can jump over the line.	final-blend
+1052	lamp	1	2	Ending blends	A thing that gives light.	The lamp beside my bed is bright.	final-blend
+1053	bump	1	2	Ending blends	To hit something lightly by accident.	Try not to bump the table.	final-blend
+1054	camp	1	2	Ending blends	To stay outdoors in a tent or shelter.	We camp by the lake each summer.	final-blend
+1055	damp	1	2	Ending blends	Slightly wet.	My towel was still damp.	final-blend
+1056	hump	1	2	Ending blends	A rounded rise on a back or surface.	The camel had one hump.	final-blend
+1057	help	1	2	Ending blends	To make a task easier for someone.	Please help me stack the blocks.	final-blend
+1058	gulp	1	2	Ending blends	To swallow in one big mouthful.	I took a gulp of water.	final-blend
+1059	yelp	1	2	Ending blends	A short sharp cry.	The startled pup gave a yelp.	final-blend
+1060	milk	1	2	Ending blends	A white drink that can come from a cow.	I poured milk on my cereal.	final-blend
+1061	silk	1	2	Ending blends	Fine smooth thread made by a silkworm.	The scarf was made of silk.	final-blend
+1062	sulk	1	2	Ending blends	To stay quiet and gloomy when upset.	The story's bear went to sulk in its cave.	final-blend
+1063	belt	1	2	Ending blends	A strip worn around the waist.	The buckle on my belt shines.	final-blend
+1064	melt	1	2	Ending blends	To change from solid to liquid.	The ice began to melt in my hand.	final-blend
+1065	felt	1	2	Ending blends	A soft cloth made by pressing fibers together.	We cut stars from yellow felt.	final-blend
+1066	salt	1	2	Ending blends	White crystals used to season food.	Add a pinch of salt to the soup.	final-blend
+1067	nest	1	2	Ending blends	A place where a bird lays eggs.	The nest held three blue eggs.	final-blend
+1068	best	1	2	Ending blends	Better than all the others.	This is my best jump yet.	final-blend
+1069	rest	1	2	Ending blends	To stop doing something and relax.	Our feet need a rest after that walk.	final-blend
+1070	vest	1	2	Ending blends	A piece of clothing without sleeves worn over a shirt.	My orange vest has a zipper.	final-blend
+1071	list	1	2	Ending blends	Things written one below another.	We made a list of picnic foods.	final-blend
+1072	mist	1	2	Ending blends	Tiny water drops floating in air.	The mist made the dock hard to see.	final-blend
+1073	dust	1	2	Ending blends	Fine dry bits that settle on surfaces.	I wiped dust off the old frame.	final-blend
+1074	must	1	2	Ending blends	A word that says something needs to happen.	We must wash our hands before lunch.	final-blend
+1075	fast	1	2	Ending blends	Moving quickly.	The fast rabbit reached the gate first.	final-blend
+1076	last	1	2	Ending blends	Coming after all the others.	I read the last page twice.	final-blend
+1077	past	1	2	Ending blends	Beyond a certain place.	We walked past the bakery.	final-blend
+1078	left	1	2	Ending blends	The direction across from right.	Turn left at the next tree.	final-blend
+1079	soft	1	2	Ending blends	Easy to press or pleasant to touch.	My pillow is soft and fluffy.	final-blend
+1080	gift	1	2	Ending blends	Something given to another person.	The wrapped gift was for my aunt.	final-blend
+1081	ship	1	3	Consonant teams	A large boat.	The ship sailed away from the dock.	digraph-sh
+1082	shop	1	3	Consonant teams	A place where people buy things.	The toy shop has a red door.	digraph-sh
+1083	shed	1	3	Consonant teams	A small building used to store things.	We keep our tools in the shed.	digraph-sh
+1084	shin	1	3	Consonant teams	The front of the leg below the knee.	My new sock covers my shin.	digraph-sh
+1085	shut	1	3	Consonant teams	To close.	Please shut the gate behind you.	digraph-sh
+1086	shell	1	3	Consonant teams	A hard outer covering on some animals.	I found an empty snail shell.	digraph-sh
+1087	dish	1	3	Consonant teams	A shallow container used to serve food.	The blue dish holds peas.	digraph-sh
+1088	fish	1	3	Consonant teams	An animal that lives in water and breathes with gills.	A silver fish swam under the log.	digraph-sh
+1089	wish	1	3	Consonant teams	Something you hope will happen.	My wish is to see a whale.	digraph-sh
+1090	rush	1	3	Consonant teams	To move in a hurry.	We did not need to rush to breakfast.	digraph-sh
+1091	chin	1	3	Consonant teams	The part of your face below your mouth.	A raindrop landed on my chin.	digraph-ch
+1092	chip	1	3	Consonant teams	A thin piece broken off something.	A tiny chip of bark fell off the log.	digraph-ch
+1093	chop	1	3	Consonant teams	To cut into pieces with quick downward strokes.	Dad will chop the carrots for soup.	digraph-ch
+1094	chat	1	3	Consonant teams	To talk together in a friendly way.	We chat on the walk home.	digraph-ch
+1095	chess	1	3	Consonant teams	A board game with kings, queens, and other pieces.	We played chess at the kitchen table.	digraph-ch
+1096	chill	1	3	Consonant teams	A feeling of cold.	There was a chill in the morning air.	digraph-ch
+1097	chick	1	3	Consonant teams	A baby chicken.	The fuzzy chick followed the hen.	digraph-ch
+1098	much	1	3	Consonant teams	A large amount.	I had so much fun in the pool.	digraph-ch
+1099	such	1	3	Consonant teams	A word that points out a kind or degree.	It was such a windy day that my hat flew off.	digraph-ch
+1100	rich	1	3	Consonant teams	Having a full strong flavor.	The soup had a rich taste.	digraph-ch
+1101	thin	1	3	Consonant teams	Having little thickness.	I cut a thin slice of pear.	digraph-th
+1102	thick	1	3	Consonant teams	Wide from one side to the other.	The frost made a thick layer on the branch.	digraph-th
+1103	this	1	3	Consonant teams	A word that points to one thing nearby.	I like this blue stone.	digraph-th
+1104	that	1	3	Consonant teams	A word that points to one thing farther away.	Look at that bird on the fence.	digraph-th
+1105	then	1	3	Consonant teams	After something else happens.	We washed our hands and then ate lunch.	digraph-th
+1106	them	1	3	Consonant teams	A word for several people or things receiving an action.	I saw the ducks and fed them peas.	digraph-th
+1107	than	1	3	Consonant teams	A word used to compare two things.	My kite flew higher than the roof.	digraph-th
+1108	bath	1	3	Consonant teams	A wash in a tub of water.	My muddy puppy needs a bath.	digraph-th
+1109	path	1	3	Consonant teams	A way to walk or travel.	The stone path led to our gate.	digraph-th
+1110	moth	1	3	Consonant teams	A winged insect often seen near lights at night.	A gray moth rested on the screen.	digraph-th
+1111	back	1	3	Consonant teams	The side of your body behind your chest.	My backpack rests against my back.	digraph-ck
+1112	neck	1	3	Consonant teams	The part that joins your head to your body.	The giraffe has a long neck.	digraph-ck
+1113	duck	1	3	Consonant teams	A water bird with a wide flat bill.	The duck paddled beside the boat.	digraph-ck
+1114	sock	1	3	Consonant teams	A covering worn on a foot.	One striped sock slipped down.	digraph-ck
+1115	rock	1	3	Consonant teams	A hard solid piece of the earth.	We sat on a smooth rock.	digraph-ck
+1116	pack	1	3	Consonant teams	To put things in a bag or box for travel.	I will pack my lunch.	digraph-ck
+1117	pick	1	3	Consonant teams	To choose one thing from several.	Please pick a book for tonight.	digraph-ck
+1118	lock	1	3	Consonant teams	A device that keeps something closed.	The small lock on the gate clicked.	digraph-ck
+1119	tick	1	3	Consonant teams	A short clicking sound.	I heard the tick of a clock.	digraph-ck
+1120	luck	1	3	Consonant teams	A good or bad result that happens by chance.	We had good luck finding shells.	digraph-ck
+1121	cake	1	4	Long vowels	A sweet baked food often served in slices.	My birthday cake had lemon icing.	silent-e,long-a
+1122	bake	1	4	Long vowels	To cook with the heat of an oven.	We bake bread on Saturdays.	silent-e,long-a
+1123	lake	1	4	Long vowels	A large body of water surrounded by land.	The lake looked blue in the sunshine.	silent-e,long-a
+1124	make	1	4	Long vowels	To create something.	We can make a house from boxes.	silent-e,long-a
+1125	rake	1	4	Long vowels	A garden tool with a row of teeth.	I used the rake to gather leaves.	silent-e,long-a
+1126	name	1	4	Long vowels	The word people use to call someone or something.	I wrote my name on the label.	silent-e,long-a
+1127	game	1	4	Long vowels	An activity played for fun with rules.	Our favorite game uses five stones.	silent-e,long-a
+1128	same	1	4	Long vowels	Exactly alike.	Our cups are the same size.	silent-e,long-a
+1129	tame	1	4	Long vowels	Comfortable around people.	The tame pony took a carrot gently.	silent-e,long-a
+1130	gate	1	4	Long vowels	A door in a fence.	Please close the gate after you leave.	silent-e,long-a
+1131	late	1	4	Long vowels	After the expected time.	The bus was late this morning.	silent-e,long-a
+1132	date	1	4	Long vowels	A particular day on a calendar.	We circled the date of our trip.	silent-e,long-a
+1133	wave	1	4	Long vowels	A moving ridge on the surface of water.	A small wave rocked our boat.	silent-e,long-a
+1134	cave	1	4	Long vowels	A natural hollow place in rock.	A bat flew into the cave.	silent-e,long-a
+1135	save	1	4	Long vowels	To keep something for later.	I will save a slice for you.	silent-e,long-a
+1136	gave	1	4	Long vowels	Handed something to someone in the past.	She gave me a feather.	silent-e,long-a
+1137	tape	1	4	Long vowels	A sticky strip for joining things.	A piece of tape held the card shut.	silent-e,long-a
+1138	cape	1	4	Long vowels	A loose piece of clothing hanging from the shoulders.	The dancer's cape floated behind her.	silent-e,long-a
+1139	safe	1	4	Long vowels	Protected from harm.	The eggs were safe in the nest.	silent-e,long-a
+1140	face	1	4	Long vowels	The front of the head.	A breeze cooled my face.	silent-e,long-a
+1141	kite	1	4	Long vowels	A light frame flown in the wind on a string.	Our kite has a ribbon tail.	silent-e,long-i
+1142	bite	1	4	Long vowels	To cut into something with teeth.	I took a bite of toast.	silent-e,long-i
+1143	site	1	4	Long vowels	A place where something is built or happens.	We chose a flat site for our tent.	silent-e,long-i
+1144	ride	1	4	Long vowels	To travel on or in something.	I ride my bike after school.	silent-e,long-i
+1145	hide	1	4	Long vowels	To put something where it cannot be seen.	Squirrels hide nuts underground.	silent-e,long-i
+1146	wide	1	4	Long vowels	Measuring a long way from side to side.	Our canoe crossed the wide river.	silent-e,long-i
+1147	line	1	4	Long vowels	A long narrow mark.	I drew a crooked line.	silent-e,long-i
+1148	fine	1	4	Long vowels	Very thin or tiny in size.	The beach had fine white sand.	silent-e,long-i
+1149	vine	1	4	Long vowels	A plant with long climbing or trailing stems.	The bean vine curled around the pole.	silent-e,long-i
+1150	pine	1	4	Long vowels	A tree with needles and cones.	A tall pine grew near our tent.	silent-e,long-i
+1151	home	1	4	Long vowels	The place where someone lives.	We went home after the picnic.	silent-e,long-o
+1152	bone	1	4	Long vowels	A hard part that supports an animal's body.	The drawing showed a leg bone.	silent-e,long-o
+1153	cone	1	4	Long vowels	A shape with a round base and a pointed top.	My party hat is shaped like a cone.	silent-e,long-o
+1154	hole	1	4	Long vowels	An opening in something.	The mouse slipped through a hole.	silent-e,long-o
+1155	pole	1	4	Long vowels	A long straight stick or thin post.	A flag flew from the tall pole.	silent-e,long-o
+1156	rope	1	4	Long vowels	Thick strong cord.	Our swing hangs from a rope.	silent-e,long-o
+1157	hope	1	4	Long vowels	To want something good to happen.	I hope the seeds grow tall.	silent-e,long-o
+1158	rose	1	4	Long vowels	A flower that often grows on a prickly stem.	One pink rose opened today.	silent-e,long-o
+1159	nose	1	4	Long vowels	The part of your face used for smelling.	A snowflake landed on my nose.	silent-e,long-o
+1160	note	1	4	Long vowels	A short written message.	I left a note beside the bowl.	silent-e,long-o
+1161	said	1	5	Common words	Spoke some words in the past.	The cook said the pies were ready.	high-frequency
+1162	says	1	5	Common words	Speaks or tells something.	The sign says to walk slowly.	high-frequency
+1163	have	1	5	Common words	To own or hold something.	I have three blue marbles.	high-frequency
+1164	some	1	5	Common words	An amount or number without an exact count.	We picked some red berries.	high-frequency
+1165	come	1	5	Common words	To move closer to someone or something.	Please come to the table.	high-frequency
+1166	one	1	5	Common words	The number before two.	There was one peach left.	high-frequency
+1167	two	1	5	Common words	One more than one.	Our rabbit has two long ears.	high-frequency
+1168	four	1	5	Common words	One more than three.	The little cart has four wheels.	high-frequency
+1169	five	1	5	Common words	One more than four.	I held up five fingers.	high-frequency
+1170	here	1	5	Common words	In this place.	Our picnic spot is here under the tree.	high-frequency
+1171	there	1	5	Common words	In or at that place.	My bag is over there by the door.	high-frequency
+1172	were	1	5	Common words	A word that tells how several things used to be.	The puddles were deep yesterday.	high-frequency
+1173	want	1	5	Common words	To wish to have or do something.	I want to learn to skate.	high-frequency
+1174	what	1	5	Common words	A word used to ask about a thing.	Do you know what is in the box?	high-frequency
+1175	when	1	5	Common words	A word that asks or tells about time.	Tell me when the bread is ready.	high-frequency
+1176	where	1	5	Common words	A word that asks or tells about a place.	I know where the toys belong.	high-frequency
+1177	who	1	5	Common words	A word used to ask about a person.	Do you know who painted the sign?	high-frequency
+1178	why	1	5	Common words	A word used to ask for a reason.	Can you tell me why leaves fall?	high-frequency
+1179	with	1	5	Common words	Together or alongside.	I made a fort with my sister.	high-frequency
+1180	they	1	5	Common words	A word for people or things already mentioned.	The robins sang as they flew.	high-frequency
+1181	your	1	5	Common words	Belonging to the person being spoken to.	Please hang your scarf here.	high-frequency
+1182	our	1	5	Common words	Belonging to us.	We hung stars on our door.	high-frequency
+1183	their	1	5	Common words	Belonging to them.	The dogs found their toys.	high-frequency
+1184	out	1	5	Common words	Away from the inside.	The chick peeped as it came out.	high-frequency
+1185	down	1	5	Common words	Toward a lower place.	The leaf drifted down.	high-frequency
+1186	over	1	5	Common words	Across or above something.	A bird flew over the fence.	high-frequency
+1187	under	1	5	Common words	Below something.	A kitten hid under the bench.	high-frequency
+1188	into	1	5	Common words	From outside to inside.	She stepped into the warm room.	high-frequency
+1189	away	1	5	Common words	To another place.	Our paper boat floated away.	high-frequency
+1190	again	1	5	Common words	One more time.	Read the funny part again.	high-frequency
+1191	look	1	5	Common words	To use your eyes to see.	Please look for my yellow sock.	high-frequency
+1192	book	1	5	Common words	Pages fastened together for reading.	My book is about a friendly bear.	high-frequency
+1193	good	1	5	Common words	Pleasant or of high quality.	Fresh bread smells good.	high-frequency
+1194	food	1	5	Common words	Something people or animals eat.	The birds found food by the pond.	high-frequency
+1195	room	1	5	Common words	A space inside a building separated by walls.	The sunny room has two windows.	high-frequency
+1196	soon	1	5	Common words	In a short time.	The bells will ring soon.	high-frequency
+1197	moon	1	5	Common words	The round object that travels around Earth.	We saw the moon above the roof.	high-frequency
+1198	tree	1	5	Common words	A large plant with a woody trunk.	A robin perched in the tree.	high-frequency
+1199	see	1	5	Common words	To notice something with your eyes.	I can see a sail on the lake.	high-frequency
+1200	feet	1	5	Common words	The body parts at the ends of your legs.	My feet left prints in the sand.	high-frequency
